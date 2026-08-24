@@ -4,6 +4,7 @@
     <modules>
       <module fileurl="file://$PROJECT_DIR$/.idea/leetcode-sulutions.iml" filepath="$PROJECT_DIR$/.idea/leetcode-sulutions.iml" />
       <module fileurl="file://$PROJECT_DIR$/pascal_ triangle/pascal_ triangle.iml" filepath="$PROJECT_DIR$/pascal_ triangle/pascal_ triangle.iml" />
+      <module fileurl="file://$PROJECT_DIR$/pivot_index/pivot_index.iml" filepath="$PROJECT_DIR$/pivot_index/pivot_index.iml" />
     </modules>
   </component>
 </project>
